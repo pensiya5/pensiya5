@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title">
+  <title id="title">pensiya5</title>
+  <defs>
+    <radialGradient id="background">
+      <stop stop-color="#34302b"/>
+      <stop offset="1" stop-color="#141517"/>
+    </radialGradient>
+    <linearGradient id="ornament">
+      <stop stop-color="#a48d61" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#a48d61"/>
+      <stop offset="1" stop-color="#a48d61" stop-opacity="0"/>
+    </linearGradient>
+    <g id="wing">
+      <path d="M418 194C332 187 270 135 212 54C223 111 260 170 322 196C285 193 246 181 216 159C267 215 351 228 418 194Z" fill="#0e0f11" stroke="#6c6251" stroke-opacity=".45"/>
+      <path d="M373 196Q286 174 235 92M351 207Q280 201 238 177" fill="none" stroke="#a48d61" stroke-opacity=".23"/>
+    </g>
+  </defs>
+  <rect width="960" height="270" rx="12" fill="url(#background)"/>
+  <rect x="12" y="12" width="936" height="246" rx="6" fill="none" stroke="#a48d61" stroke-opacity=".48"/>
+  <circle cx="480" cy="128" r="92" fill="none" stroke="#a48d61" stroke-opacity=".45"/>
+  <circle cx="480" cy="128" r="81" fill="none" stroke="#a48d61" stroke-opacity=".22"/>
+  <use href="#wing"/>
+  <use href="#wing" transform="translate(960 0) scale(-1 1)"/>
+  <path d="M480 37l5 8-5 8-5-8z" fill="#a48d61"/>
+  <rect x="284" y="90" width="392" height="81" rx="4" fill="#171719" fill-opacity=".82"/>
+  <text x="480" y="148" text-anchor="middle" fill="#e6ddcb" font-family="Georgia, serif" font-size="73" letter-spacing="4">pensiya5</text>
+  <path d="M365 181h230" stroke="url(#ornament)"/>
+</svg>
